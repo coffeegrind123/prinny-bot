@@ -55,7 +55,7 @@
     "check": "npm run lint && npm run typecheck && npm run test"
   },
   "dependencies": {
-    "fake-indexeddb": "^6.2.8",
+    "fake-indexeddb": "^6.2.9",
     "marked": "^18.2.0",
     "matrix-js-sdk": "^45.0.0"
   },
