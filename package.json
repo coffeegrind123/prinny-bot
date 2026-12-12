@@ -1,7 +1,7 @@
 {
   "name": "@prinny/bot",
   "version": "0.1.0",
-  "description": "Telegram-style bot framework for Matrix \u2014 slash command menus, inline keyboards, callback queries and reply keyboards, with plain-text fallback for clients that don't support them",
+  "description": "Telegram-style bot framework for Matrix — slash command menus, inline keyboards, callback queries and reply keyboards, with plain-text fallback for clients that don't support them",
   "type": "module",
   "license": "MIT",
   "repository": {
@@ -20,7 +20,7 @@
     "cinny"
   ],
   "engines": {
-    "node": ">=20.11"
+    "node": ">=22"
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -55,17 +55,17 @@
     "check": "npm run lint && npm run typecheck && npm run test"
   },
   "dependencies": {
-    "fake-indexeddb": "^6.2.8",
-    "marked": "^18.2.0",
-    "matrix-js-sdk": "^45.0.0"
+    "fake-indexeddb": "^6.2.9",
+    "marked": "^18.4.1",
+    "matrix-js-sdk": "^45.2.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/node": "^22.20.5",
-    "@typescript-eslint/eslint-plugin": "^8.72.2",
-    "@typescript-eslint/parser": "^8.72.2",
-    "eslint": "^10.14.0",
-    "typescript": "^6.0.3",
-    "vitest": "^5.1.0"
+    "@types/node": "^22.20.8",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
+    "eslint": "^10.17.0",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2"
   }
 }
