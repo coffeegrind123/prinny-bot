@@ -56,7 +56,7 @@
   },
   "dependencies": {
     "fake-indexeddb": "^6.2.9",
-    "marked": "^18.4.1",
+    "marked": "^18.4.2",
     "matrix-js-sdk": "^45.2.0"
   },
   "devDependencies": {
